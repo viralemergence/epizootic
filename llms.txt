@@ -1,4 +1,4 @@
-# epizootic ![](reference/figures/hex.svg)
+# epizootic
 
 `epizootic` is an extension to `poems`, a spatially-explicit,
 process-explicit, pattern-oriented framework for modeling population
