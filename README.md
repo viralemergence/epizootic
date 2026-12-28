@@ -1,7 +1,7 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-# epizootic <img src='man/figures/hex.svg' align="right" height="125" />
+# epizootic <img src='man/figures/logo.svg' class="logo" align="right" height="125" />
 
 <!-- badges: start -->
 
