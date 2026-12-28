@@ -17,7 +17,7 @@ Description: This extension of the pattern-oriented modeling framework of the
 License: GPL (>= 3)
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
-URL: https://github.com/viralemergence/epizootic
+URL: https://github.com/viralemergence/epizootic, https://viralemergence.github.io/epizootic/
 BugReports: https://github.com/viralemergence/epizootic/issues
 Depends: R (>= 4.3.0)
 Imports:
@@ -60,4 +60,4 @@ LinkingTo:
     RcppArmadillo
 VignetteBuilder: knitr
 LazyData: true
-Config/roxygen2/version: 8.1.0
+Config/roxygen2/version: 8.1.2

@@ -12,6 +12,7 @@ This extension of the pattern-oriented modeling framework of the 'poems' package
 Useful links:
 \itemize{
   \item \url{https://github.com/viralemergence/epizootic}
+  \item \url{https://viralemergence.github.io/epizootic/}
   \item Report bugs at \url{https://github.com/viralemergence/epizootic/issues}
 }
 
